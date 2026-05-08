@@ -3,6 +3,7 @@ package dao;
 import model.Aluno;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface IAlunoDAO {
     // CRUD
@@ -14,4 +15,7 @@ public interface IAlunoDAO {
     void atualizarAluno(Aluno aluno);
     // D -> DELETE
     void excluirAluno(int id);
+
+    // Get by ID
+    Optional<Aluno> buscarPorId(int id);
 }
